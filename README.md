@@ -83,3 +83,13 @@ Gradient Boosting achieved the best performance across all 5 funnel stages.
 - [ ] Deploy as a REST API with FastAPI
 - [ ] A/B test intervention strategies for drop-off stages
 - [ ] Add SHAP explainability for feature importance
+
+## 🚀 Quick Start
+
+```bash
+# Run the full pipeline
+python run.py
+
+# Or step by step
+python -c "from src.pipeline import run_pipeline; run_pipeline()"
+```
