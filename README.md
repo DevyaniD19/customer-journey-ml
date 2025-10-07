@@ -1,5 +1,10 @@
 # Customer Journey Mapping & Analytics using Machine Learning
 
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://www.python.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikitlearn)](https://scikit-learn.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+
 A Python-based analytics project that maps customer journeys through 5 funnel stages (Awareness → Consideration → Purchase → Retention → Advocacy), identifies drop-off points, and uses ML to predict which stage a customer will reach.
 
 ## Features
