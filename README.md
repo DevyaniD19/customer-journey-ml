@@ -63,3 +63,15 @@ python run.py
 - Python (pandas, numpy, matplotlib, seaborn, scikit-learn)
 - Logistic Regression, Random Forest, Gradient Boosting
 - Jupyter Notebooks
+
+## 📊 Model Results
+
+| Model | Accuracy | Macro F1 |
+|-------|----------|----------|
+| Logistic Regression | 78.2% | 0.76 |
+| Random Forest | 83.5% | 0.82 |
+| Gradient Boosting | **85.1%** | **0.84** |
+
+Gradient Boosting achieved the best performance across all 5 funnel stages.
+
+**Most predictive features:** engagement_score, time_since_first_visit, num_sessions, avg_session_duration
