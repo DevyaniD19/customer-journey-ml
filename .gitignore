@@ -1,44 +1,30 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.pyo
-*.pyd
-*.so
-*.egg
 *.egg-info/
 dist/
 build/
-.eggs/
 
 # Virtual environments
-.venv/
-venv/
+.env
+.venv
 env/
-ENV/
+venv/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Environment variables
-.env
-.env.*
-
-# IDE / Editor
-.vscode/
-.idea/
-*.swp
-*~
+# Data & outputs
+data/*.csv
+outputs/*.png
+outputs/*.pdf
+*.pkl
+*.joblib
 
 # OS
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Logs
-*.log
+# IDE
+.vscode/
+.idea/
