@@ -75,3 +75,11 @@ python run.py
 Gradient Boosting achieved the best performance across all 5 funnel stages.
 
 **Most predictive features:** engagement_score, time_since_first_visit, num_sessions, avg_session_duration
+
+## 🔮 Future Work
+
+- [ ] Integrate with CRM data for real customer journeys
+- [ ] Add time-series analysis for stage transition timing
+- [ ] Deploy as a REST API with FastAPI
+- [ ] A/B test intervention strategies for drop-off stages
+- [ ] Add SHAP explainability for feature importance
