@@ -1,0 +1,401 @@
+respondent_id,age_bracket,gender_label,city_tier,discovery_channel,first_touchpoint,browsing_frequency,satisfaction_rating,recommend_score,has_purchased,repeat_buyer,left_review,referred_others,pain_point,preferred_category,journey_stage
+R0001,25-34,Female,Tier 1,Email Campaign,Physical Store,2.0,2,5.0,False,False,False,False,High prices,Hoodies,Awareness
+R0002,35-44,Prefer not to say,Tier 2,Email Campaign,Website,4.0,1,3.0,True,False,False,False,High prices,Sneakers,Purchase
+R0003,25-34,Male,Tier 2,Google Search,Marketplace (Amazon/Flipkart),3.0,1,1.0,False,False,False,False,High prices,Sneakers,Consideration
+R0004,18-24,Female,Tier 1,Word of Mouth,Mobile App,3.0,3,6.0,False,False,False,False,Slow delivery,Backpacks,Consideration
+R0005,25-34,Female,Tier 3,Instagram,Social Media DM,,4,7.0,False,False,False,False,None,Hoodies,Consideration
+R0006,25-34,Female,Tier 1,Word of Mouth,Social Media DM,,3,5.0,True,True,False,True,High prices,Joggers,Retention
+R0007,35-44,Male,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),2.0,5,9.0,True,True,True,True,None,Joggers,Advocacy
+R0008,25-34,Female,Tier 2,YouTube,Social Media DM,2.0,3,5.0,True,False,True,False,Slow delivery,Joggers,Retention
+R0009,18-24,Female,Tier 3,Word of Mouth,Website,2.0,4,6.0,False,False,False,False,None,Accessories,Consideration
+R0010,18-24,Male,Tier 1,Instagram,Mobile App,,3,5.0,True,True,False,True,Poor quality,T-Shirts,Retention
+R0011,45-54,Female,Tier 1,Email Campaign,Website,2.0,2,4.0,True,False,False,False,Slow delivery,T-Shirts,Purchase
+R0012,18-24,Female,Tier 1,Instagram,Physical Store,5.0,3,3.0,False,False,False,False,Slow delivery,Boxers,Consideration
+R0013,18-24,Male,Tier 1,Influencer,Website,5.0,3,5.0,False,False,False,False,,Shirts,Consideration
+R0014,25-34,Female,Tier 2,Email Campaign,Mobile App,2.0,4,8.0,True,False,True,False,Website issues,Hoodies,Retention
+R0015,25-34,Male,Tier 2,Instagram,Mobile App,3.0,5,9.0,True,True,False,False,None,Sneakers,Retention
+R0016,18-24,Female,Tier 3,Email Campaign,Social Media DM,2.0,3,6.0,False,False,False,False,Website issues,Sneakers,Consideration
+R0017,45-54,Male,Tier 1,Facebook Ads,Mobile App,5.0,4,7.0,True,True,False,True,,T-Shirts,Advocacy
+R0018,18-24,Male,Tier 2,Google Search,Website,4.0,3,4.0,True,False,False,False,Limited sizes,Backpacks,Purchase
+R0019,55+,Female,Tier 2,Google Search,Marketplace (Amazon/Flipkart),3.0,4,6.0,True,True,True,True,Poor quality,Sneakers,Advocacy
+R0020,25-34,Female,Tier 3,Instagram,Marketplace (Amazon/Flipkart),3.0,4,8.0,True,False,True,False,None,Shirts,Retention
+R0021,45-54,Female,Tier 3,Google Search,Website,4.0,4,8.0,True,False,False,False,None,Joggers,Purchase
+R0022,35-44,Male,Tier 1,Word of Mouth,Website,4.0,2,,True,False,True,False,High prices,Backpacks,Retention
+R0023,35-44,Male,Tier 1,Email Campaign,Website,3.0,1,1.0,False,False,False,False,Poor quality,Backpacks,Consideration
+R0024,18-24,Female,Tier 1,Instagram,Website,4.0,3,6.0,False,False,False,False,Slow delivery,Backpacks,Consideration
+R0025,18-24,Female,Tier 2,Google Search,Mobile App,5.0,4,7.0,True,False,True,False,High prices,Accessories,Retention
+R0026,18-24,Male,Tier 3,YouTube,Physical Store,3.0,3,4.0,True,True,False,True,Slow delivery,Shirts,Retention
+R0027,25-34,Male,Tier 1,Word of Mouth,Mobile App,4.0,1,2.0,True,True,True,False,Slow delivery,T-Shirts,Retention
+R0028,25-34,Non-binary,Tier 3,Word of Mouth,Website,2.0,1,4.0,False,False,False,False,Slow delivery,Shirts,Awareness
+R0029,35-44,Female,Tier 1,YouTube,Website,3.0,5,8.0,True,True,False,False,None,T-Shirts,Retention
+R0030,35-44,Male,Tier 1,Google Search,Website,1.0,4,9.0,True,False,False,False,None,Backpacks,Purchase
+R0031,45-54,Female,Tier 2,Google Search,Website,5.0,4,6.0,False,False,False,False,None,Shirts,Consideration
+R0032,25-34,Male,Tier 2,Facebook Ads,Website,5.0,4,7.0,True,False,False,False,Website issues,Backpacks,Purchase
+R0033,45-54,Male,Tier 3,Word of Mouth,Marketplace (Amazon/Flipkart),3.0,1,2.0,False,False,False,False,None,Shirts,Consideration
+R0034,25-34,Male,Tier 2,Google Search,Website,3.0,3,5.0,False,False,False,False,Bad customer support,Boxers,Consideration
+R0035,18-24,Female,Tier 1,Google Search,Website,5.0,3,6.0,True,True,True,True,Bad customer support,Hoodies,Retention
+R0036,25-34,Female,Tier 1,Influencer,Website,3.0,5,10.0,True,True,False,True,None,Sneakers,Advocacy
+R0037,18-24,Male,Tier 3,Facebook Ads,Mobile App,2.0,4,8.0,True,True,False,True,None,Boxers,Advocacy
+R0038,25-34,Male,Tier 3,Instagram,Mobile App,5.0,4,6.0,True,True,False,False,,Joggers,Retention
+R0039,55+,Female,Tier 1,Word of Mouth,Mobile App,4.0,4,9.0,False,False,False,False,None,Sneakers,Consideration
+R0040,35-44,Male,Tier 1,Google Search,Website,2.0,4,6.0,True,True,False,True,None,Accessories,Advocacy
+R0041,45-54,Female,Tier 2,Influencer,Marketplace (Amazon/Flipkart),3.0,5,9.0,True,True,False,False,Poor quality,Accessories,Retention
+R0042,35-44,Female,Tier 1,Google Search,Marketplace (Amazon/Flipkart),1.0,2,3.0,True,True,False,True,,Joggers,Retention
+R0043,25-34,Female,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),3.0,2,2.0,False,False,False,False,Poor quality,Shirts,Consideration
+R0044,18-24,Female,Tier 1,Instagram,Website,4.0,3,6.0,False,False,False,False,None,Backpacks,Consideration
+R0045,45-54,Male,Tier 2,Google Search,Website,4.0,4,5.0,True,True,False,False,None,Backpacks,Retention
+R0046,25-34,Female,Tier 2,Influencer,Website,4.0,4,9.0,False,False,False,False,None,Sneakers,Consideration
+R0047,25-34,Male,Tier 2,Email Campaign,Mobile App,2.0,2,2.0,True,True,True,False,,Accessories,Retention
+R0048,55+,Female,Tier 1,Word of Mouth,Website,3.0,1,2.0,False,False,False,False,Slow delivery,Sneakers,Consideration
+R0049,18-24,Female,Tier 1,YouTube,Mobile App,4.0,4,8.0,True,False,False,False,Bad customer support,Boxers,Purchase
+R0050,25-34,Female,Tier 2,Influencer,Website,4.0,2,3.0,True,True,False,False,Bad customer support,Sneakers,Retention
+R0051,18-24,Male,Tier 1,YouTube,Mobile App,3.0,1,1.0,False,False,False,False,High prices,T-Shirts,Consideration
+R0052,25-34,Female,Tier 1,Google Search,Mobile App,3.0,4,6.0,True,False,False,False,None,Accessories,Purchase
+R0053,25-34,Male,Tier 3,Word of Mouth,Mobile App,4.0,3,5.0,True,True,True,True,High prices,Boxers,Retention
+R0054,45-54,Female,Tier 3,Instagram,Website,5.0,4,7.0,False,False,False,False,High prices,Backpacks,Consideration
+R0055,18-24,Non-binary,Tier 2,Instagram,Physical Store,3.0,3,5.0,False,False,False,False,Slow delivery,T-Shirts,Consideration
+R0056,35-44,Female,Tier 1,Word of Mouth,Physical Store,3.0,5,8.0,True,True,False,True,None,Hoodies,Advocacy
+R0057,55+,Male,Tier 2,Google Search,Marketplace (Amazon/Flipkart),4.0,4,8.0,True,True,False,False,Slow delivery,Shirts,Retention
+R0058,55+,Non-binary,Tier 2,Google Search,Mobile App,1.0,5,9.0,True,False,False,False,None,Accessories,Purchase
+R0059,45-54,Male,Tier 3,Word of Mouth,Mobile App,3.0,5,7.0,True,True,False,True,Website issues,T-Shirts,Advocacy
+R0060,25-34,Male,Tier 2,Google Search,Website,3.0,3,5.0,False,False,False,False,Poor quality,Sneakers,Consideration
+R0061,35-44,Non-binary,Tier 2,Word of Mouth,Mobile App,2.0,3,5.0,True,False,False,False,Website issues,T-Shirts,Purchase
+R0062,18-24,Female,Tier 2,Google Search,Mobile App,3.0,4,7.0,True,True,False,True,None,Sneakers,Advocacy
+R0063,25-34,Male,Tier 3,Instagram,Website,3.0,4,7.0,True,False,False,False,None,Boxers,Purchase
+R0064,35-44,Non-binary,Tier 2,Word of Mouth,Website,1.0,4,6.0,False,False,False,False,None,T-Shirts,Consideration
+R0065,25-34,Non-binary,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),2.0,5,10.0,True,True,False,True,None,Sneakers,Advocacy
+R0066,35-44,Male,Tier 3,Word of Mouth,Website,5.0,4,8.0,True,False,False,False,High prices,Joggers,Purchase
+R0067,18-24,Male,Tier 3,Instagram,Mobile App,3.0,4,6.0,True,True,False,True,None,Sneakers,Advocacy
+R0068,25-34,Male,Tier 1,Instagram,Website,3.0,5,10.0,True,True,False,True,None,Joggers,Advocacy
+R0069,18-24,Female,Tier 1,Facebook Ads,Mobile App,3.0,4,6.0,True,True,False,True,High prices,Sneakers,Advocacy
+R0070,45-54,Female,Tier 1,Email Campaign,Mobile App,2.0,4,6.0,True,True,False,False,None,Shirts,Retention
+R0071,18-24,Female,Tier 3,Instagram,Physical Store,3.0,4,6.0,True,True,False,False,None,Hoodies,Retention
+R0072,45-54,Female,Tier 1,Google Search,Website,4.0,3,7.0,False,False,False,False,Limited sizes,Hoodies,Consideration
+R0073,35-44,Female,Tier 3,YouTube,Marketplace (Amazon/Flipkart),4.0,4,,True,True,True,True,None,Sneakers,Advocacy
+R0074,18-24,Female,Tier 3,Influencer,Physical Store,3.0,5,10.0,True,True,False,True,None,Accessories,Advocacy
+R0075,18-24,Non-binary,Tier 2,Instagram,Marketplace (Amazon/Flipkart),4.0,4,5.0,True,False,False,False,High prices,Sneakers,Purchase
+R0076,55+,Female,Tier 1,YouTube,Website,4.0,4,6.0,False,False,False,False,None,Shirts,Consideration
+R0077,25-34,Non-binary,Tier 2,Google Search,Physical Store,2.0,1,2.0,True,False,False,False,Limited sizes,Hoodies,Purchase
+R0078,25-34,Male,Tier 2,YouTube,Mobile App,3.0,4,7.0,True,True,True,False,High prices,Sneakers,Retention
+R0079,25-34,Male,Tier 3,Instagram,Marketplace (Amazon/Flipkart),3.0,3,6.0,True,False,False,False,Poor quality,Backpacks,Purchase
+R0080,55+,Female,Tier 1,Email Campaign,Mobile App,4.0,1,2.0,False,False,False,False,None,Hoodies,Consideration
+R0081,25-34,Female,Tier 1,Influencer,Website,5.0,5,10.0,False,False,False,False,,Hoodies,Consideration
+R0082,25-34,Male,Tier 2,Word of Mouth,Physical Store,3.0,5,9.0,True,True,False,True,None,Sneakers,Advocacy
+R0083,35-44,Non-binary,Tier 2,Google Search,Mobile App,2.0,1,3.0,False,False,False,False,Bad customer support,Boxers,Awareness
+R0084,18-24,Male,Tier 1,Instagram,Website,3.0,3,5.0,True,True,True,True,Bad customer support,T-Shirts,Retention
+R0085,18-24,Male,Tier 1,YouTube,Website,1.0,1,1.0,False,False,False,False,Poor quality,Sneakers,Awareness
+R0086,55+,Female,Tier 3,Facebook Ads,Website,5.0,4,6.0,False,False,False,False,None,Boxers,Consideration
+R0087,55+,Female,Tier 2,Google Search,Marketplace (Amazon/Flipkart),3.0,3,6.0,True,True,False,True,None,T-Shirts,Retention
+R0088,25-34,Male,Tier 2,Word of Mouth,Mobile App,3.0,5,8.0,True,True,False,True,High prices,Sneakers,Advocacy
+R0089,25-34,Male,Tier 1,Instagram,Marketplace (Amazon/Flipkart),5.0,5,10.0,True,False,True,False,None,Boxers,Retention
+R0090,18-24,Female,Tier 3,Word of Mouth,Website,,5,10.0,False,False,False,False,Limited sizes,Accessories,Consideration
+R0091,25-34,Male,Tier 2,Word of Mouth,Marketplace (Amazon/Flipkart),3.0,3,6.0,False,False,False,False,Website issues,Joggers,Consideration
+R0092,18-24,Non-binary,Tier 1,YouTube,Website,4.0,3,7.0,False,False,False,False,None,T-Shirts,Consideration
+R0093,18-24,Male,Tier 2,Influencer,Website,2.0,5,9.0,True,True,False,True,None,Shirts,Advocacy
+R0094,45-54,Male,Tier 1,YouTube,Website,4.0,3,5.0,True,False,False,False,High prices,Sneakers,Purchase
+R0095,18-24,Male,Tier 2,YouTube,Physical Store,,4,,True,False,False,False,High prices,Joggers,Purchase
+R0096,45-54,Male,Tier 1,Google Search,Marketplace (Amazon/Flipkart),2.0,4,8.0,False,False,False,False,Slow delivery,T-Shirts,Consideration
+R0097,18-24,Male,Tier 1,Facebook Ads,Physical Store,4.0,4,7.0,True,False,False,False,None,Joggers,Purchase
+R0098,55+,Male,Tier 1,Facebook Ads,Mobile App,4.0,4,6.0,True,False,False,False,None,Sneakers,Purchase
+R0099,25-34,Female,Tier 2,Email Campaign,Website,4.0,5,9.0,True,True,False,True,Slow delivery,T-Shirts,Advocacy
+R0100,35-44,Male,Tier 1,Google Search,Mobile App,4.0,3,6.0,True,True,False,True,Slow delivery,Backpacks,Retention
+R0101,25-34,Male,Tier 2,Google Search,Mobile App,5.0,5,9.0,True,True,False,True,None,Backpacks,Advocacy
+R0102,18-24,Non-binary,Tier 1,YouTube,Marketplace (Amazon/Flipkart),,5,9.0,True,False,False,False,None,Backpacks,Purchase
+R0103,25-34,Male,Tier 1,Word of Mouth,Marketplace (Amazon/Flipkart),2.0,4,9.0,True,True,False,True,None,Backpacks,Advocacy
+R0104,35-44,Female,Tier 2,Word of Mouth,Physical Store,4.0,4,8.0,True,True,False,False,None,Sneakers,Retention
+R0105,18-24,Prefer not to say,Tier 1,Influencer,Website,2.0,5,10.0,True,True,True,False,None,Joggers,Retention
+R0106,18-24,Male,Tier 1,YouTube,Website,4.0,3,6.0,False,False,False,False,Slow delivery,Shirts,Consideration
+R0107,25-34,Prefer not to say,Tier 1,YouTube,Mobile App,5.0,4,8.0,True,False,False,False,None,Hoodies,Purchase
+R0108,55+,Male,Tier 1,Google Search,Mobile App,4.0,3,5.0,False,False,False,False,Slow delivery,Backpacks,Consideration
+R0109,18-24,Male,Tier 3,Instagram,Social Media DM,3.0,3,6.0,False,False,False,False,,Hoodies,Consideration
+R0110,18-24,Male,Tier 3,Word of Mouth,Website,1.0,4,4.0,True,True,True,True,None,Backpacks,Advocacy
+R0111,18-24,Female,Tier 1,Google Search,Website,2.0,4,8.0,True,True,False,False,None,Sneakers,Retention
+R0112,45-54,Male,Tier 3,Word of Mouth,Mobile App,2.0,3,7.0,True,False,True,False,High prices,Joggers,Retention
+R0113,25-34,Male,Tier 3,Google Search,Website,5.0,1,,False,False,False,False,Slow delivery,Boxers,Consideration
+R0114,25-34,Male,Tier 1,YouTube,Mobile App,2.0,5,9.0,True,True,True,True,Poor quality,Backpacks,Advocacy
+R0115,45-54,Female,Tier 3,YouTube,Physical Store,4.0,4,7.0,True,False,False,False,None,T-Shirts,Purchase
+R0116,35-44,Female,Tier 2,Email Campaign,Marketplace (Amazon/Flipkart),3.0,3,5.0,False,False,False,False,Limited sizes,T-Shirts,Consideration
+R0117,25-34,Female,Tier 2,Influencer,Marketplace (Amazon/Flipkart),5.0,4,8.0,True,False,False,False,None,Joggers,Purchase
+R0118,25-34,Male,Tier 2,Instagram,Mobile App,4.0,4,8.0,True,True,False,True,None,Backpacks,Advocacy
+R0119,18-24,Female,Tier 1,Word of Mouth,Physical Store,3.0,5,8.0,True,True,False,True,None,Shirts,Advocacy
+R0120,25-34,Female,Tier 3,Facebook Ads,Physical Store,3.0,5,7.0,True,False,False,False,,Sneakers,Purchase
+R0121,55+,Female,Tier 1,Google Search,Website,2.0,3,3.0,False,False,False,False,,Hoodies,Consideration
+R0122,25-34,Female,Tier 1,Email Campaign,Marketplace (Amazon/Flipkart),5.0,5,9.0,True,True,False,True,None,Sneakers,Advocacy
+R0123,25-34,Male,Tier 2,Influencer,Mobile App,5.0,4,7.0,False,False,False,False,Website issues,Hoodies,Consideration
+R0124,18-24,Female,Tier 2,YouTube,Marketplace (Amazon/Flipkart),,3,6.0,False,False,False,False,Website issues,Boxers,Consideration
+R0125,35-44,Female,Tier 2,Instagram,Mobile App,2.0,4,7.0,False,False,False,False,High prices,Boxers,Consideration
+R0126,18-24,Male,Tier 2,Instagram,Mobile App,1.0,2,3.0,True,False,False,False,Slow delivery,Accessories,Purchase
+R0127,35-44,Male,Tier 1,Word of Mouth,Social Media DM,4.0,4,7.0,True,True,True,True,Limited sizes,T-Shirts,Advocacy
+R0128,45-54,Female,Tier 1,Word of Mouth,Website,3.0,4,,True,True,True,True,None,Backpacks,Advocacy
+R0129,25-34,Male,Tier 2,Facebook Ads,Mobile App,,3,6.0,False,False,False,False,High prices,T-Shirts,Consideration
+R0130,45-54,Prefer not to say,Tier 1,Instagram,Website,3.0,2,2.0,False,False,False,False,High prices,Sneakers,Consideration
+R0131,55+,Female,Tier 2,Word of Mouth,Marketplace (Amazon/Flipkart),,5,10.0,True,False,True,False,None,Hoodies,Retention
+R0132,25-34,Male,Tier 2,YouTube,Website,4.0,3,6.0,False,False,False,False,Website issues,Backpacks,Consideration
+R0133,45-54,Female,Tier 1,Word of Mouth,Social Media DM,,2,5.0,False,False,False,False,Website issues,Backpacks,Consideration
+R0134,18-24,Male,Tier 1,Instagram,Marketplace (Amazon/Flipkart),2.0,3,5.0,False,False,False,False,Poor quality,Hoodies,Consideration
+R0135,45-54,Non-binary,Tier 1,YouTube,Marketplace (Amazon/Flipkart),4.0,5,8.0,True,True,False,True,High prices,T-Shirts,Advocacy
+R0136,18-24,Male,Tier 2,Instagram,Marketplace (Amazon/Flipkart),5.0,5,9.0,True,False,True,False,High prices,Hoodies,Retention
+R0137,35-44,Female,Tier 1,YouTube,Website,1.0,5,8.0,True,True,False,True,None,Boxers,Advocacy
+R0138,18-24,Male,Tier 2,Instagram,Website,,4,7.0,False,False,False,False,None,Shirts,Consideration
+R0139,18-24,Female,Tier 2,YouTube,Mobile App,4.0,1,1.0,False,False,False,False,Limited sizes,Hoodies,Consideration
+R0140,35-44,Male,Tier 3,YouTube,Mobile App,4.0,3,5.0,True,True,False,True,Poor quality,Accessories,Retention
+R0141,45-54,Male,Tier 1,Instagram,Mobile App,4.0,4,9.0,True,True,False,False,None,T-Shirts,Retention
+R0142,55+,Male,Tier 3,Influencer,Website,2.0,5,9.0,True,True,False,True,Website issues,T-Shirts,Advocacy
+R0143,18-24,Female,Tier 2,Google Search,Website,4.0,1,1.0,True,False,True,False,Limited sizes,Boxers,Retention
+R0144,55+,Male,Tier 2,Facebook Ads,Mobile App,4.0,2,5.0,True,True,False,False,Bad customer support,Shirts,Retention
+R0145,35-44,Male,Tier 2,Google Search,Website,4.0,4,9.0,True,True,False,False,None,Joggers,Retention
+R0146,18-24,Male,Tier 1,Instagram,Mobile App,3.0,3,7.0,True,True,False,False,Slow delivery,T-Shirts,Retention
+R0147,35-44,Female,Tier 3,Google Search,Marketplace (Amazon/Flipkart),5.0,3,7.0,False,False,False,False,Bad customer support,Boxers,Consideration
+R0148,18-24,Female,Tier 1,Instagram,Website,3.0,4,7.0,True,False,True,False,None,Boxers,Retention
+R0149,25-34,Female,Tier 2,Influencer,Physical Store,3.0,3,6.0,True,False,False,False,High prices,Hoodies,Purchase
+R0150,25-34,Non-binary,Tier 1,Influencer,Physical Store,2.0,5,10.0,True,True,False,False,None,Hoodies,Retention
+R0151,25-34,Male,Tier 2,Facebook Ads,Mobile App,1.0,4,6.0,True,False,True,False,None,Shirts,Retention
+R0152,25-34,Female,Tier 2,Instagram,Mobile App,2.0,2,,False,False,False,False,High prices,Boxers,Awareness
+R0153,18-24,Female,Tier 1,Word of Mouth,Mobile App,3.0,4,9.0,True,True,False,True,None,Hoodies,Advocacy
+R0154,35-44,Female,Tier 1,Instagram,Website,4.0,4,9.0,False,False,False,False,Website issues,Sneakers,Consideration
+R0155,25-34,Male,Tier 1,YouTube,Website,1.0,3,4.0,True,False,False,False,Bad customer support,Joggers,Purchase
+R0156,35-44,Female,Tier 3,Email Campaign,Physical Store,2.0,4,9.0,False,False,False,False,Poor quality,Joggers,Consideration
+R0157,18-24,Female,Tier 1,Influencer,Website,5.0,3,5.0,True,False,False,False,Slow delivery,Accessories,Purchase
+R0158,35-44,Non-binary,Tier 3,Word of Mouth,Website,4.0,1,2.0,True,False,True,False,Slow delivery,Sneakers,Retention
+R0159,35-44,Male,Tier 1,Email Campaign,Website,2.0,3,5.0,False,False,False,False,Bad customer support,Hoodies,Consideration
+R0160,45-54,Female,Tier 1,Google Search,Website,4.0,4,6.0,True,True,False,True,Website issues,Shirts,Advocacy
+R0161,35-44,Non-binary,Tier 1,Email Campaign,Mobile App,3.0,3,4.0,False,False,False,False,Poor quality,Joggers,Consideration
+R0162,25-34,Male,Tier 1,Influencer,Social Media DM,4.0,4,8.0,True,False,False,False,None,Accessories,Purchase
+R0163,45-54,Female,Tier 2,Facebook Ads,Website,1.0,4,7.0,True,True,False,True,None,Shirts,Advocacy
+R0164,35-44,Prefer not to say,Tier 2,YouTube,Mobile App,3.0,3,7.0,False,False,False,False,Slow delivery,Sneakers,Consideration
+R0165,35-44,Non-binary,Tier 3,Word of Mouth,Website,5.0,3,5.0,True,False,False,False,Slow delivery,Sneakers,Purchase
+R0166,35-44,Male,Tier 1,Google Search,Mobile App,3.0,3,5.0,True,True,False,False,Limited sizes,Shirts,Retention
+R0167,35-44,Female,Tier 1,Google Search,Marketplace (Amazon/Flipkart),4.0,5,9.0,True,False,False,False,Slow delivery,T-Shirts,Purchase
+R0168,18-24,Female,Tier 1,YouTube,Physical Store,4.0,5,9.0,True,True,False,True,None,Accessories,Advocacy
+R0169,55+,Male,Tier 3,Word of Mouth,Mobile App,3.0,3,7.0,True,False,False,False,High prices,Accessories,Purchase
+R0170,55+,Non-binary,Tier 1,Google Search,Website,4.0,5,9.0,False,False,False,False,None,T-Shirts,Consideration
+R0171,25-34,Male,Tier 1,Google Search,Marketplace (Amazon/Flipkart),4.0,5,9.0,True,True,False,True,None,Shirts,Advocacy
+R0172,25-34,Female,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),1.0,4,,True,True,True,True,Poor quality,Sneakers,Advocacy
+R0173,18-24,Female,Tier 2,Influencer,Website,3.0,3,6.0,True,True,False,False,Bad customer support,Joggers,Retention
+R0174,18-24,Non-binary,Tier 1,Influencer,Physical Store,2.0,3,4.0,True,True,False,True,Slow delivery,Boxers,Retention
+R0175,18-24,Female,Tier 3,YouTube,Website,2.0,5,10.0,True,False,True,False,None,Boxers,Retention
+R0176,25-34,Female,Tier 1,Word of Mouth,Mobile App,2.0,2,4.0,True,True,True,False,Limited sizes,Backpacks,Retention
+R0177,25-34,Female,Tier 1,Instagram,Website,5.0,5,9.0,True,True,False,True,None,Shirts,Advocacy
+R0178,35-44,Male,Tier 1,Word of Mouth,Physical Store,3.0,4,7.0,True,True,False,True,None,Shirts,Advocacy
+R0179,25-34,Male,Tier 2,YouTube,Website,4.0,5,10.0,True,True,False,True,None,Sneakers,Advocacy
+R0180,18-24,Male,Tier 1,Facebook Ads,Social Media DM,3.0,5,10.0,True,True,False,True,High prices,Backpacks,Advocacy
+R0181,18-24,Prefer not to say,Tier 1,Instagram,Website,3.0,3,5.0,False,False,False,False,Slow delivery,Backpacks,Consideration
+R0182,45-54,Female,Tier 1,Instagram,Marketplace (Amazon/Flipkart),3.0,4,7.0,True,True,True,True,None,T-Shirts,Advocacy
+R0183,35-44,Female,Tier 3,YouTube,Website,3.0,4,7.0,False,False,False,False,,Sneakers,Consideration
+R0184,35-44,Male,Tier 2,Email Campaign,Physical Store,2.0,4,7.0,False,False,False,False,None,T-Shirts,Consideration
+R0185,35-44,Male,Tier 2,Instagram,Website,4.0,2,3.0,True,False,False,False,Bad customer support,T-Shirts,Purchase
+R0186,25-34,Male,Tier 2,YouTube,Physical Store,4.0,5,,True,True,True,True,,Joggers,Advocacy
+R0187,35-44,Male,Tier 2,YouTube,Marketplace (Amazon/Flipkart),2.0,1,,False,False,False,False,Poor quality,Hoodies,Awareness
+R0188,45-54,Female,Tier 3,Influencer,Website,1.0,3,4.0,False,False,False,False,Slow delivery,Accessories,Consideration
+R0189,18-24,Male,Tier 2,YouTube,Marketplace (Amazon/Flipkart),4.0,5,7.0,False,False,False,False,None,Hoodies,Consideration
+R0190,25-34,Female,Tier 2,Instagram,Mobile App,2.0,4,7.0,True,False,False,False,None,Hoodies,Purchase
+R0191,35-44,Male,Tier 1,Word of Mouth,Website,3.0,4,9.0,True,True,True,True,High prices,Joggers,Advocacy
+R0192,25-34,Male,Tier 3,Instagram,Website,3.0,3,5.0,True,True,False,True,Website issues,Accessories,Retention
+R0193,55+,Female,Tier 3,Google Search,Marketplace (Amazon/Flipkart),5.0,3,4.0,False,False,False,False,Limited sizes,Sneakers,Consideration
+R0194,55+,Male,Tier 1,Word of Mouth,Mobile App,4.0,3,,False,False,False,False,Bad customer support,Hoodies,Consideration
+R0195,18-24,Prefer not to say,Tier 2,YouTube,Website,3.0,4,7.0,True,True,False,False,None,Shirts,Retention
+R0196,25-34,Female,Tier 1,Facebook Ads,Mobile App,5.0,4,10.0,False,False,False,False,Slow delivery,Joggers,Consideration
+R0197,45-54,Female,Tier 1,Facebook Ads,Mobile App,4.0,2,4.0,False,False,False,False,None,T-Shirts,Consideration
+R0198,55+,Female,Tier 1,Word of Mouth,Website,3.0,4,7.0,True,True,False,True,None,Joggers,Advocacy
+R0199,25-34,Male,Tier 3,Influencer,Social Media DM,4.0,4,7.0,False,False,False,False,None,T-Shirts,Consideration
+R0200,35-44,Male,Tier 1,Google Search,Website,1.0,5,9.0,True,False,False,False,None,Backpacks,Purchase
+R0201,35-44,Male,Tier 1,Word of Mouth,Website,4.0,3,6.0,True,False,True,False,High prices,T-Shirts,Retention
+R0202,25-34,Male,Tier 3,Word of Mouth,Website,4.0,5,10.0,True,False,True,False,None,Hoodies,Retention
+R0203,18-24,Male,Tier 1,YouTube,Mobile App,2.0,5,7.0,False,False,False,False,Limited sizes,Boxers,Consideration
+R0204,45-54,Male,Tier 2,Google Search,Mobile App,4.0,3,6.0,False,False,False,False,Slow delivery,Boxers,Consideration
+R0205,55+,Male,Tier 1,Google Search,Marketplace (Amazon/Flipkart),2.0,4,6.0,False,False,False,False,None,Backpacks,Consideration
+R0206,18-24,Female,Tier 3,Facebook Ads,Marketplace (Amazon/Flipkart),3.0,4,8.0,True,True,True,True,None,Backpacks,Advocacy
+R0207,25-34,Male,Tier 1,Instagram,Marketplace (Amazon/Flipkart),2.0,2,3.0,False,False,False,False,Limited sizes,Backpacks,Awareness
+R0208,45-54,Male,Tier 3,Word of Mouth,Mobile App,1.0,5,9.0,True,True,False,False,None,Hoodies,Retention
+R0209,45-54,Male,Tier 3,Google Search,Marketplace (Amazon/Flipkart),1.0,4,9.0,True,True,True,True,None,Accessories,Advocacy
+R0210,18-24,Female,Tier 3,Instagram,Website,2.0,4,8.0,True,False,True,False,None,Boxers,Retention
+R0211,25-34,Male,Tier 1,YouTube,Mobile App,3.0,2,5.0,False,False,False,False,Website issues,Shirts,Consideration
+R0212,25-34,Female,Tier 2,Influencer,Physical Store,4.0,1,1.0,False,False,False,False,None,Sneakers,Consideration
+R0213,35-44,Male,Tier 2,Google Search,Mobile App,2.0,5,7.0,True,True,False,True,None,Shirts,Advocacy
+R0214,45-54,Male,Tier 2,Facebook Ads,Marketplace (Amazon/Flipkart),3.0,5,9.0,True,False,False,False,High prices,Hoodies,Purchase
+R0215,35-44,Female,Tier 2,Google Search,Marketplace (Amazon/Flipkart),5.0,2,3.0,True,False,True,False,High prices,Accessories,Retention
+R0216,25-34,Female,Tier 2,Facebook Ads,Website,3.0,4,7.0,True,False,False,False,None,Shirts,Purchase
+R0217,35-44,Male,Tier 1,Facebook Ads,Mobile App,1.0,3,5.0,True,False,True,False,None,T-Shirts,Retention
+R0218,18-24,Female,Tier 2,Google Search,Physical Store,4.0,3,7.0,False,False,False,False,Poor quality,T-Shirts,Consideration
+R0219,35-44,Male,Tier 3,Facebook Ads,Mobile App,4.0,3,5.0,False,False,False,False,None,Shirts,Consideration
+R0220,35-44,Female,Tier 2,Word of Mouth,Website,5.0,4,6.0,True,True,False,True,None,Shirts,Advocacy
+R0221,25-34,Male,Tier 3,Word of Mouth,Website,3.0,4,7.0,True,True,True,True,None,Shirts,Advocacy
+R0222,55+,Female,Tier 1,Word of Mouth,Mobile App,4.0,4,6.0,True,False,False,False,Website issues,Accessories,Purchase
+R0223,25-34,Female,Tier 3,Word of Mouth,Website,,5,,False,False,False,False,None,Accessories,Consideration
+R0224,45-54,Male,Tier 1,Facebook Ads,Website,4.0,5,9.0,True,False,False,False,None,Sneakers,Purchase
+R0225,25-34,Female,Tier 1,Influencer,Website,3.0,5,9.0,True,True,False,True,Slow delivery,T-Shirts,Advocacy
+R0226,18-24,Female,Tier 2,Email Campaign,Social Media DM,3.0,4,7.0,True,True,True,True,None,T-Shirts,Advocacy
+R0227,35-44,Male,Tier 2,Google Search,Mobile App,2.0,3,5.0,False,False,False,False,Limited sizes,T-Shirts,Consideration
+R0228,18-24,Female,Tier 1,Email Campaign,Website,3.0,4,6.0,True,True,True,False,Slow delivery,Boxers,Retention
+R0229,45-54,Male,Tier 2,Email Campaign,Marketplace (Amazon/Flipkart),3.0,4,7.0,True,False,False,False,Website issues,T-Shirts,Purchase
+R0230,25-34,Female,Tier 1,Instagram,Marketplace (Amazon/Flipkart),4.0,1,1.0,False,False,False,False,Bad customer support,Shirts,Consideration
+R0231,35-44,Female,Tier 1,YouTube,Marketplace (Amazon/Flipkart),3.0,1,1.0,True,False,False,False,Limited sizes,Backpacks,Purchase
+R0232,18-24,Male,Tier 1,YouTube,Marketplace (Amazon/Flipkart),3.0,4,7.0,True,True,False,True,None,Accessories,Advocacy
+R0233,35-44,Male,Tier 3,Influencer,Website,4.0,5,10.0,True,True,True,True,None,Joggers,Advocacy
+R0234,18-24,Female,Tier 1,Google Search,Website,3.0,5,10.0,True,True,False,True,None,Joggers,Advocacy
+R0235,25-34,Female,Tier 2,Influencer,Marketplace (Amazon/Flipkart),3.0,5,9.0,True,False,False,False,Bad customer support,Accessories,Purchase
+R0236,18-24,Male,Tier 2,Word of Mouth,Website,4.0,4,8.0,True,True,False,True,None,Sneakers,Advocacy
+R0237,25-34,Male,Tier 2,Instagram,Marketplace (Amazon/Flipkart),,4,7.0,True,False,False,False,Limited sizes,T-Shirts,Purchase
+R0238,25-34,Prefer not to say,Tier 2,Google Search,Website,5.0,3,7.0,False,False,False,False,Website issues,Boxers,Consideration
+R0239,25-34,Female,Tier 2,Instagram,Marketplace (Amazon/Flipkart),2.0,4,7.0,True,False,False,False,None,Joggers,Purchase
+R0240,18-24,Male,Tier 3,YouTube,Marketplace (Amazon/Flipkart),4.0,3,6.0,True,True,True,False,,Backpacks,Retention
+R0241,25-34,Female,Tier 2,Influencer,Mobile App,2.0,4,7.0,False,False,False,False,,Hoodies,Consideration
+R0242,45-54,Prefer not to say,Tier 1,Instagram,Mobile App,3.0,5,8.0,True,True,False,True,None,Boxers,Advocacy
+R0243,18-24,Male,Tier 1,Instagram,Mobile App,4.0,5,8.0,True,True,False,True,None,Backpacks,Advocacy
+R0244,35-44,Female,Tier 1,Facebook Ads,Mobile App,4.0,4,7.0,True,True,True,True,Slow delivery,T-Shirts,Advocacy
+R0245,18-24,Non-binary,Tier 1,Influencer,Physical Store,3.0,4,7.0,True,True,True,True,None,Sneakers,Advocacy
+R0246,35-44,Male,Tier 2,Word of Mouth,Physical Store,3.0,4,7.0,True,False,True,False,None,Boxers,Retention
+R0247,18-24,Male,Tier 2,YouTube,Physical Store,4.0,4,8.0,True,False,True,False,,T-Shirts,Retention
+R0248,18-24,Male,Tier 1,Instagram,Marketplace (Amazon/Flipkart),2.0,4,8.0,True,True,True,False,None,Sneakers,Retention
+R0249,55+,Female,Tier 2,Word of Mouth,Website,4.0,4,7.0,True,True,False,True,,Backpacks,Advocacy
+R0250,45-54,Male,Tier 3,Instagram,Marketplace (Amazon/Flipkart),4.0,5,10.0,True,True,True,True,None,Boxers,Advocacy
+R0251,18-24,Male,Tier 2,YouTube,Website,1.0,4,7.0,False,False,False,False,None,Hoodies,Consideration
+R0252,25-34,Female,Tier 2,Influencer,Website,5.0,4,7.0,True,False,False,False,None,T-Shirts,Purchase
+R0253,25-34,Female,Tier 1,Instagram,Mobile App,3.0,5,8.0,True,True,False,False,None,Accessories,Retention
+R0254,45-54,Male,Tier 2,Instagram,Marketplace (Amazon/Flipkart),4.0,5,8.0,True,True,False,True,None,Boxers,Advocacy
+R0255,35-44,Male,Tier 1,YouTube,Physical Store,2.0,1,2.0,False,False,False,False,High prices,T-Shirts,Awareness
+R0256,25-34,Non-binary,Tier 1,YouTube,Physical Store,4.0,4,9.0,True,True,True,True,Website issues,Boxers,Advocacy
+R0257,18-24,Female,Tier 2,Instagram,Social Media DM,3.0,4,6.0,True,False,False,False,None,Backpacks,Purchase
+R0258,25-34,Female,Tier 1,Instagram,Marketplace (Amazon/Flipkart),5.0,4,8.0,False,False,False,False,None,Accessories,Consideration
+R0259,25-34,Female,Tier 1,Influencer,Website,1.0,5,10.0,True,True,False,True,High prices,Sneakers,Advocacy
+R0260,35-44,Non-binary,Tier 1,Facebook Ads,Mobile App,2.0,3,6.0,True,False,False,False,Slow delivery,Boxers,Purchase
+R0261,25-34,Female,Tier 3,Instagram,Mobile App,2.0,2,4.0,False,False,False,False,None,Sneakers,Awareness
+R0262,25-34,Female,Tier 3,Email Campaign,Mobile App,2.0,5,7.0,True,True,True,True,None,Boxers,Advocacy
+R0263,25-34,Female,Tier 2,Google Search,Physical Store,1.0,3,5.0,False,False,False,False,Website issues,Accessories,Consideration
+R0264,18-24,Male,Tier 2,Instagram,Mobile App,3.0,3,5.0,False,False,False,False,Bad customer support,Joggers,Consideration
+R0265,35-44,Male,Tier 1,Word of Mouth,Physical Store,5.0,4,8.0,False,False,False,False,None,Sneakers,Consideration
+R0266,45-54,Male,Tier 1,Word of Mouth,Marketplace (Amazon/Flipkart),4.0,3,7.0,True,True,False,False,Website issues,Hoodies,Retention
+R0267,25-34,Female,Tier 1,Instagram,Website,4.0,4,8.0,False,False,False,False,None,Backpacks,Consideration
+R0268,35-44,Female,Tier 1,Google Search,Mobile App,2.0,4,6.0,False,False,False,False,Limited sizes,Accessories,Consideration
+R0269,45-54,Male,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),4.0,3,5.0,True,True,False,True,Poor quality,Backpacks,Retention
+R0270,25-34,Female,Tier 1,Instagram,Mobile App,,2,4.0,False,False,False,False,Website issues,Accessories,Consideration
+R0271,18-24,Male,Tier 2,Instagram,Social Media DM,4.0,5,8.0,False,False,False,False,High prices,Joggers,Consideration
+R0272,45-54,Male,Tier 1,Google Search,Website,1.0,1,2.0,False,False,False,False,Bad customer support,Sneakers,Awareness
+R0273,18-24,Female,Tier 2,Influencer,Mobile App,5.0,4,7.0,True,False,False,False,None,Sneakers,Purchase
+R0274,25-34,Male,Tier 2,Influencer,Mobile App,4.0,4,9.0,True,True,False,True,None,Backpacks,Advocacy
+R0275,18-24,Female,Tier 1,Google Search,Physical Store,5.0,3,6.0,True,False,True,False,High prices,Shirts,Retention
+R0276,45-54,Male,Tier 2,Google Search,Website,3.0,5,10.0,True,True,True,True,None,Shirts,Advocacy
+R0277,45-54,Female,Tier 1,Email Campaign,Mobile App,2.0,4,9.0,True,False,False,False,Limited sizes,Shirts,Purchase
+R0278,18-24,Female,Tier 1,Instagram,Marketplace (Amazon/Flipkart),4.0,4,9.0,True,False,False,False,None,Boxers,Purchase
+R0279,18-24,Male,Tier 3,Influencer,Social Media DM,4.0,5,9.0,True,False,True,False,None,T-Shirts,Retention
+R0280,35-44,Female,Tier 2,Email Campaign,Website,3.0,3,5.0,True,True,False,True,Slow delivery,Sneakers,Retention
+R0281,55+,Male,Tier 1,Facebook Ads,Social Media DM,4.0,3,5.0,True,True,False,False,High prices,Accessories,Retention
+R0282,18-24,Male,Tier 3,Influencer,Marketplace (Amazon/Flipkart),,2,3.0,False,False,False,False,Bad customer support,Backpacks,Awareness
+R0283,45-54,Female,Tier 1,YouTube,Mobile App,4.0,3,4.0,True,True,False,True,Slow delivery,T-Shirts,Retention
+R0284,18-24,Prefer not to say,Tier 2,YouTube,Mobile App,2.0,1,1.0,True,False,False,False,None,Hoodies,Purchase
+R0285,18-24,Female,Tier 1,Google Search,Physical Store,4.0,3,4.0,False,False,False,False,Slow delivery,T-Shirts,Consideration
+R0286,25-34,Female,Tier 2,Influencer,Marketplace (Amazon/Flipkart),4.0,4,,False,False,False,False,None,Sneakers,Consideration
+R0287,25-34,Male,Tier 2,YouTube,Physical Store,2.0,3,5.0,True,True,False,False,,T-Shirts,Retention
+R0288,35-44,Non-binary,Tier 1,Google Search,Marketplace (Amazon/Flipkart),4.0,4,8.0,True,False,True,False,None,Accessories,Retention
+R0289,45-54,Male,Tier 3,Google Search,Website,4.0,4,7.0,False,False,False,False,None,T-Shirts,Consideration
+R0290,18-24,Non-binary,Tier 2,Instagram,Marketplace (Amazon/Flipkart),5.0,5,8.0,True,True,False,True,None,Backpacks,Advocacy
+R0291,25-34,Female,Tier 1,Word of Mouth,Social Media DM,4.0,3,6.0,True,True,False,False,Slow delivery,Boxers,Retention
+R0292,18-24,Female,Tier 3,Word of Mouth,Website,5.0,5,7.0,True,True,True,True,None,T-Shirts,Advocacy
+R0293,35-44,Male,Tier 3,Google Search,Website,3.0,5,10.0,True,False,False,False,None,Backpacks,Purchase
+R0294,25-34,Male,Tier 1,YouTube,Physical Store,2.0,4,6.0,True,True,True,True,,Joggers,Advocacy
+R0295,35-44,Female,Tier 3,Word of Mouth,Website,5.0,4,8.0,True,True,False,False,None,Joggers,Retention
+R0296,18-24,Male,Tier 3,YouTube,Marketplace (Amazon/Flipkart),3.0,5,10.0,False,False,False,False,None,Backpacks,Consideration
+R0297,18-24,Female,Tier 1,Instagram,Website,5.0,4,9.0,True,True,False,False,None,Joggers,Retention
+R0298,18-24,Female,Tier 1,Instagram,Marketplace (Amazon/Flipkart),5.0,3,5.0,False,False,False,False,Website issues,Hoodies,Consideration
+R0299,45-54,Female,Tier 1,Email Campaign,Website,2.0,3,6.0,True,True,True,True,Limited sizes,Sneakers,Retention
+R0300,35-44,Male,Tier 1,Word of Mouth,Mobile App,1.0,3,7.0,True,False,True,False,Website issues,Shirts,Retention
+R0301,35-44,Male,Tier 1,Email Campaign,Mobile App,4.0,5,8.0,True,True,False,True,Limited sizes,Shirts,Advocacy
+R0302,35-44,Female,Tier 1,Word of Mouth,Mobile App,5.0,5,9.0,True,True,True,True,None,Boxers,Advocacy
+R0303,55+,Male,Tier 1,Google Search,Website,,4,8.0,True,False,False,False,None,T-Shirts,Purchase
+R0304,18-24,Male,Tier 1,Influencer,Marketplace (Amazon/Flipkart),3.0,3,4.0,False,False,False,False,Slow delivery,Accessories,Consideration
+R0305,45-54,Female,Tier 3,Google Search,Mobile App,3.0,4,8.0,True,False,True,False,None,Sneakers,Retention
+R0306,18-24,Male,Tier 3,Word of Mouth,Mobile App,4.0,3,7.0,True,False,False,False,High prices,Joggers,Purchase
+R0307,18-24,Male,Tier 3,YouTube,Mobile App,4.0,4,7.0,True,True,False,True,None,Shirts,Advocacy
+R0308,18-24,Male,Tier 3,Instagram,Mobile App,2.0,3,5.0,True,False,True,False,Limited sizes,Boxers,Retention
+R0309,35-44,Non-binary,Tier 3,Email Campaign,Website,5.0,4,7.0,True,True,False,True,None,Joggers,Advocacy
+R0310,45-54,Non-binary,Tier 1,Word of Mouth,Website,2.0,5,10.0,True,True,True,True,None,Hoodies,Advocacy
+R0311,25-34,Male,Tier 1,YouTube,Website,5.0,5,10.0,True,False,False,False,None,Sneakers,Purchase
+R0312,25-34,Female,Tier 3,Word of Mouth,Mobile App,2.0,4,6.0,True,True,True,True,None,Accessories,Advocacy
+R0313,25-34,Male,Tier 1,Google Search,Mobile App,3.0,5,8.0,True,True,True,True,None,Hoodies,Advocacy
+R0314,18-24,Non-binary,Tier 1,Instagram,Marketplace (Amazon/Flipkart),2.0,3,5.0,True,True,False,True,Slow delivery,Joggers,Retention
+R0315,25-34,Male,Tier 2,Instagram,Mobile App,3.0,1,2.0,False,False,False,False,Slow delivery,Joggers,Consideration
+R0316,25-34,Male,Tier 2,Word of Mouth,Marketplace (Amazon/Flipkart),2.0,2,4.0,True,True,True,True,Limited sizes,Shirts,Retention
+R0317,55+,Male,Tier 3,Instagram,Mobile App,1.0,3,5.0,False,False,False,False,Slow delivery,Joggers,Consideration
+R0318,25-34,Male,Tier 1,Word of Mouth,Mobile App,2.0,5,8.0,True,False,True,False,None,Shirts,Retention
+R0319,35-44,Male,Tier 2,Instagram,Website,2.0,4,7.0,True,False,True,False,None,Backpacks,Retention
+R0320,45-54,Female,Tier 1,Facebook Ads,Website,1.0,4,8.0,True,True,True,False,High prices,T-Shirts,Retention
+R0321,18-24,Female,Tier 2,Email Campaign,Social Media DM,3.0,5,8.0,True,True,False,True,None,Shirts,Advocacy
+R0322,35-44,Male,Tier 1,Instagram,Mobile App,1.0,4,,True,True,False,True,Bad customer support,Boxers,Advocacy
+R0323,18-24,Female,Tier 1,Facebook Ads,Website,2.0,5,10.0,True,False,False,False,None,Shirts,Purchase
+R0324,18-24,Male,Tier 1,Instagram,Mobile App,3.0,5,8.0,True,True,False,True,None,Accessories,Advocacy
+R0325,35-44,Female,Tier 1,Influencer,Website,3.0,5,8.0,True,True,False,True,None,Boxers,Advocacy
+R0326,45-54,Female,Tier 1,Google Search,Marketplace (Amazon/Flipkart),1.0,3,7.0,True,False,True,False,Website issues,Hoodies,Retention
+R0327,25-34,Male,Tier 2,Instagram,Physical Store,4.0,5,9.0,True,True,True,True,None,Joggers,Advocacy
+R0328,55+,Male,Tier 1,Google Search,Website,4.0,5,9.0,True,True,True,False,None,Backpacks,Retention
+R0329,45-54,Male,Tier 2,Word of Mouth,Website,4.0,2,2.0,True,False,True,False,Slow delivery,Shirts,Retention
+R0330,45-54,Female,Tier 3,Influencer,Marketplace (Amazon/Flipkart),3.0,4,6.0,False,False,False,False,Website issues,Shirts,Consideration
+R0331,18-24,Male,Tier 3,YouTube,Website,3.0,4,7.0,False,False,False,False,,T-Shirts,Consideration
+R0332,25-34,Female,Tier 1,Influencer,Mobile App,,4,,True,True,True,False,None,Joggers,Retention
+R0333,35-44,Male,Tier 1,Word of Mouth,Website,3.0,4,7.0,False,False,False,False,None,Shirts,Consideration
+R0334,18-24,Female,Tier 2,Instagram,Website,4.0,5,9.0,True,True,True,True,None,Hoodies,Advocacy
+R0335,25-34,Male,Tier 2,Word of Mouth,Website,5.0,5,10.0,True,False,False,False,Bad customer support,Hoodies,Purchase
+R0336,35-44,Female,Tier 2,Google Search,Marketplace (Amazon/Flipkart),5.0,5,8.0,True,True,False,True,None,Boxers,Advocacy
+R0337,25-34,Male,Tier 1,YouTube,Marketplace (Amazon/Flipkart),3.0,5,9.0,True,True,True,True,None,Shirts,Advocacy
+R0338,18-24,Female,Tier 3,Influencer,Marketplace (Amazon/Flipkart),1.0,4,5.0,True,True,False,True,None,Boxers,Advocacy
+R0339,35-44,Female,Tier 2,Email Campaign,Website,3.0,4,6.0,True,True,False,True,Limited sizes,T-Shirts,Advocacy
+R0340,18-24,Male,Tier 1,YouTube,Website,2.0,4,7.0,True,False,True,False,Poor quality,Accessories,Retention
+R0341,18-24,Female,Tier 1,Instagram,Mobile App,5.0,5,9.0,True,False,False,False,None,Hoodies,Purchase
+R0342,25-34,Male,Tier 3,Instagram,Physical Store,3.0,3,5.0,False,False,False,False,Website issues,Joggers,Consideration
+R0343,25-34,Female,Tier 1,Word of Mouth,Marketplace (Amazon/Flipkart),4.0,5,8.0,True,False,False,False,None,Accessories,Purchase
+R0344,18-24,Female,Tier 2,Instagram,Website,5.0,5,9.0,True,True,True,True,None,Shirts,Advocacy
+R0345,25-34,Female,Tier 2,Influencer,Mobile App,3.0,5,10.0,True,True,False,True,Limited sizes,Boxers,Advocacy
+R0346,35-44,Female,Tier 1,Google Search,Marketplace (Amazon/Flipkart),4.0,1,1.0,True,False,True,False,Poor quality,Sneakers,Retention
+R0347,25-34,Male,Tier 3,Google Search,Mobile App,2.0,4,9.0,True,True,False,True,None,T-Shirts,Advocacy
+R0348,45-54,Non-binary,Tier 2,Facebook Ads,Marketplace (Amazon/Flipkart),3.0,3,7.0,True,True,False,False,None,Sneakers,Retention
+R0349,18-24,Male,Tier 3,Google Search,Website,4.0,5,8.0,True,True,True,True,None,Joggers,Advocacy
+R0350,35-44,Female,Tier 1,Google Search,Physical Store,5.0,1,2.0,False,False,False,False,Slow delivery,Shirts,Consideration
+R0351,25-34,Male,Tier 1,YouTube,Website,4.0,4,6.0,True,True,False,False,Website issues,Backpacks,Retention
+R0352,55+,Female,Tier 2,Facebook Ads,Mobile App,4.0,1,1.0,True,False,True,False,Bad customer support,T-Shirts,Retention
+R0353,45-54,Male,Tier 2,Influencer,Marketplace (Amazon/Flipkart),2.0,4,7.0,True,True,True,True,None,Backpacks,Advocacy
+R0354,18-24,Male,Tier 1,Facebook Ads,Mobile App,3.0,3,5.0,True,False,False,False,Poor quality,Accessories,Purchase
+R0355,25-34,Female,Tier 2,Word of Mouth,Website,3.0,3,5.0,False,False,False,False,Bad customer support,Sneakers,Consideration
+R0356,35-44,Male,Tier 1,Google Search,Physical Store,3.0,2,3.0,True,True,False,True,Poor quality,Hoodies,Retention
+R0357,18-24,Male,Tier 2,Instagram,Mobile App,1.0,4,7.0,False,False,False,False,Limited sizes,Hoodies,Consideration
+R0358,35-44,Male,Tier 2,Google Search,Website,2.0,4,6.0,True,False,True,False,None,Boxers,Retention
+R0359,25-34,Female,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),2.0,3,8.0,True,True,False,True,High prices,Boxers,Retention
+R0360,35-44,Female,Tier 1,Facebook Ads,Physical Store,3.0,4,9.0,True,False,True,False,None,T-Shirts,Retention
+R0361,18-24,Female,Tier 2,Instagram,Marketplace (Amazon/Flipkart),4.0,4,8.0,False,False,False,False,High prices,Backpacks,Consideration
+R0362,18-24,Non-binary,Tier 1,Instagram,Website,2.0,4,7.0,True,False,True,False,,Backpacks,Retention
+R0363,25-34,Female,Tier 3,Instagram,Social Media DM,3.0,5,9.0,True,True,True,True,None,Boxers,Advocacy
+R0364,35-44,Male,Tier 1,Facebook Ads,Mobile App,3.0,4,8.0,True,True,False,False,None,T-Shirts,Retention
+R0365,25-34,Female,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),5.0,3,4.0,True,True,True,True,Website issues,Hoodies,Retention
+R0366,25-34,Female,Tier 1,Influencer,Marketplace (Amazon/Flipkart),5.0,2,4.0,False,False,False,False,Limited sizes,Boxers,Consideration
+R0367,25-34,Male,Tier 1,Word of Mouth,Mobile App,4.0,5,10.0,True,False,False,False,None,Sneakers,Purchase
+R0368,18-24,Prefer not to say,Tier 2,Facebook Ads,Marketplace (Amazon/Flipkart),1.0,4,6.0,True,False,True,False,None,T-Shirts,Retention
+R0369,25-34,Male,Tier 3,Influencer,Mobile App,3.0,3,8.0,False,False,False,False,Slow delivery,Accessories,Consideration
+R0370,55+,Male,Tier 1,Email Campaign,Marketplace (Amazon/Flipkart),4.0,5,9.0,True,True,True,True,None,Hoodies,Advocacy
+R0371,18-24,Female,Tier 1,Email Campaign,Physical Store,2.0,5,8.0,True,False,True,False,None,T-Shirts,Retention
+R0372,18-24,Male,Tier 1,Instagram,Mobile App,3.0,1,1.0,True,False,True,False,Slow delivery,Hoodies,Retention
+R0373,18-24,Male,Tier 1,Word of Mouth,Mobile App,4.0,3,4.0,False,False,False,False,Slow delivery,Hoodies,Consideration
+R0374,18-24,Female,Tier 1,Influencer,Physical Store,4.0,3,7.0,True,True,False,True,Website issues,Hoodies,Retention
+R0375,18-24,Female,Tier 1,Influencer,Marketplace (Amazon/Flipkart),2.0,2,3.0,False,False,False,False,High prices,Sneakers,Awareness
+R0376,18-24,Female,Tier 1,Instagram,Physical Store,4.0,5,10.0,True,True,False,True,None,Shirts,Advocacy
+R0377,45-54,Female,Tier 2,Google Search,Mobile App,5.0,5,9.0,True,False,False,False,None,Shirts,Purchase
+R0378,18-24,Male,Tier 3,Facebook Ads,Marketplace (Amazon/Flipkart),2.0,4,7.0,False,False,False,False,None,Hoodies,Consideration
+R0379,18-24,Female,Tier 1,Influencer,Website,3.0,3,6.0,True,True,True,True,Slow delivery,Backpacks,Retention
+R0380,55+,Female,Tier 3,Influencer,Physical Store,3.0,4,6.0,False,False,False,False,None,Boxers,Consideration
+R0381,18-24,Female,Tier 1,Facebook Ads,Website,1.0,5,8.0,True,False,False,False,Website issues,Accessories,Purchase
+R0382,18-24,Male,Tier 1,YouTube,Mobile App,4.0,4,7.0,True,False,False,False,None,Sneakers,Purchase
+R0383,18-24,Female,Tier 1,YouTube,Mobile App,4.0,3,6.0,True,False,False,False,High prices,Accessories,Purchase
+R0384,25-34,Male,Tier 3,Facebook Ads,Website,2.0,3,6.0,False,False,False,False,Bad customer support,Sneakers,Consideration
+R0385,18-24,Male,Tier 2,YouTube,Marketplace (Amazon/Flipkart),2.0,5,10.0,True,False,True,False,Slow delivery,T-Shirts,Retention
+R0386,25-34,Female,Tier 3,Facebook Ads,Marketplace (Amazon/Flipkart),4.0,4,6.0,True,False,False,False,,Backpacks,Purchase
+R0387,45-54,Male,Tier 1,Google Search,Website,2.0,4,8.0,True,False,True,False,None,Hoodies,Retention
+R0388,25-34,Male,Tier 1,YouTube,Mobile App,3.0,2,3.0,False,False,False,False,Website issues,T-Shirts,Consideration
+R0389,35-44,Male,Tier 1,Google Search,Mobile App,2.0,2,4.0,False,False,False,False,High prices,T-Shirts,Awareness
+R0390,25-34,Female,Tier 2,Instagram,Mobile App,2.0,4,7.0,True,True,False,False,None,Accessories,Retention
+R0391,25-34,Male,Tier 3,YouTube,Marketplace (Amazon/Flipkart),4.0,4,,False,False,False,False,None,Sneakers,Consideration
+R0392,25-34,Female,Tier 3,Word of Mouth,Website,2.0,5,9.0,True,True,False,True,None,T-Shirts,Advocacy
+R0393,45-54,Non-binary,Tier 2,Google Search,Marketplace (Amazon/Flipkart),4.0,5,9.0,True,True,False,True,None,Sneakers,Advocacy
+R0394,35-44,Male,Tier 1,Word of Mouth,Physical Store,3.0,4,7.0,True,True,True,True,None,Hoodies,Advocacy
+R0395,25-34,Female,Tier 2,Google Search,Marketplace (Amazon/Flipkart),2.0,4,8.0,True,True,False,True,None,Joggers,Advocacy
+R0396,25-34,Male,Tier 1,Facebook Ads,Marketplace (Amazon/Flipkart),5.0,4,8.0,True,True,True,False,None,Accessories,Retention
+R0397,25-34,Male,Tier 3,Google Search,Marketplace (Amazon/Flipkart),1.0,5,8.0,True,True,False,True,None,Accessories,Advocacy
+R0398,18-24,Female,Tier 2,Google Search,Physical Store,5.0,4,7.0,True,True,False,True,Limited sizes,Hoodies,Advocacy
+R0399,18-24,Male,Tier 2,Facebook Ads,Website,3.0,4,8.0,True,True,False,False,None,Hoodies,Retention
+R0400,18-24,Male,Tier 1,YouTube,Mobile App,3.0,3,5.0,True,False,False,False,Limited sizes,Sneakers,Purchase
